@@ -1,0 +1,259 @@
+<!DOCTYPE html<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mitsubishi Dipo Taman Sidoarjo | Arya Banuadjie</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, Arial, sans-serif;
+}
+
+body{
+background:#111;
+color:#fff;
+}
+
+header{
+background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1503376780353-7e6692767b70');
+background-size:cover;
+background-position:center;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:52px;
+color:#ff0000;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:25px;
+}
+
+.btn{
+background:#e60012;
+color:white;
+padding:15px 30px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+text-decoration:none;
+display:inline-block;
+}
+
+.section{
+padding:70px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-size:36px;
+color:#ff0000;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1d1d1d;
+border-radius:12px;
+overflow:hidden;
+border:1px solid #333;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+color:#ff0000;
+margin-bottom:10px;
+}
+
+.lead-form{
+background:#1d1d1d;
+padding:30px;
+border-radius:12px;
+max-width:700px;
+margin:auto;
+}
+
+input,select{
+width:100%;
+padding:14px;
+margin-bottom:15px;
+border:none;
+border-radius:8px;
+}
+
+footer{
+background:#000;
+padding:40px 20px;
+text-align:center;
+}
+
+.whatsapp-float{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:#fff;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="hero">
+<h1>PROMO MITSUBISHI 2026</h1>
+<p>DP Ringan • Bunga Spesial • Trade In • Test Drive Gratis</p>
+<a href="#form" class="btn">Minta Penawaran</a>
+</div>
+</header>
+
+<section class="section">
+<h2 class="section-title">Pilihan Unit Mitsubishi</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d">
+<div class="card-content">
+<h3>Mitsubishi XFORCE</h3>
+<p>Compact SUV modern dengan fitur lengkap dan desain sporty.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1502877338535-766e1452684a">
+<div class="card-content">
+<h3>Mitsubishi XPANDER</h3>
+<p>MPV keluarga dengan kenyamanan terbaik di kelasnya.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7">
+<div class="card-content">
+<h3>Pajero Sport</h3>
+<p>SUV premium diesel yang tangguh dan mewah.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="section" id="form">
+<h2 class="section-title">Minta Penawaran Terbaik</h2>
+
+<div class="lead-form">
+
+<input type="text" id="nama" placeholder="Nama Lengkap" required>
+
+<input type="tel" id="hp" placeholder="Nomor HP" required>
+
+<select id="unit">
+<option>XFORCE</option>
+<option>XPANDER</option>
+<option>XPANDER CROSS</option>
+<option>PAJERO SPORT</option>
+<option>L300</option>
+<option>TRITON</option>
+</select>
+
+<input type="text" id="kota" placeholder="Kota Domisili">
+
+<button class="btn" onclick="kirimWA()">
+Kirim ke WhatsApp Sales
+</button>
+
+</div>
+</section>
+
+<footer>
+<h3>Arya Banuadjie</h3>
+<p>Sales Consultant Mitsubishi Dipo Taman Sidoarjo</p>
+<p>📞 0822-3254-6815</p>
+</footer>
+
+<a class="whatsapp-float"
+href="https://wa.me/6282232546815">
+WhatsApp
+</a>
+
+<script>
+function kirimWA(){
+
+let nama = document.getElementById('nama').value;
+let hp = document.getElementById('hp').value;
+let unit = document.getElementById('unit').value;
+let kota = document.getElementById('kota').value;
+
+let pesan =
+`Halo Pak Arya,
+
+Saya tertarik dengan Mitsubishi.
+
+Nama : ${nama}
+No HP : ${hp}
+Unit : ${unit}
+Kota : ${kota}
+
+Mohon info promo terbaik.`;
+
+window.open(
+'https://wa.me/6282232546815?text=' +
+encodeURIComponent(pesan),
+'_blank'
+);
+
+}
+</script>
+
+</body>
+</html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <script src="render.js"></script><!-- defines canvas, ctx, draw() -->
+  <script src="input.js"></script><!-- attaches keyboard + touch listeners -->
+  <script src="game.js"></script> <!-- state, loop, boot -->
+
+</body>
+</html>
